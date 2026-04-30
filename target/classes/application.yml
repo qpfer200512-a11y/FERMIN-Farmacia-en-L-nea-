@@ -1,0 +1,124 @@
+spring:
+  application:
+    name: farmacia-delivery
+
+  profiles:
+    active: dev
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/farmacia_delivery_db
+    username: ${DB_USERNAME:farmacia_user}
+    password: ${DB_PASSWORD:farmacia_pass}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+        order_inserts: true
+        order_updates: true
+        jdbc_fetch_size: 50
+        jdbc_batch_size: 25
+        default_batch_fetch_size: 20
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  # RabbitMQ
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USER:guest}
+    password: ${RABBITMQ_PASS:guest}
+    connection-timeout: 10000
+    template:
+      retry:
+        enabled: true
+        initial-interval: 1000
+        max-attempts: 3
+
+  # Mail - Mailtrap
+  mail:
+    host: ${MAIL_HOST:sandbox.smtp.mailtrap.io}
+    port: ${MAIL_PORT:2525}
+#    username: ${MAIL_USERNAME:}
+#    password: ${MAIL_PASSWORD:}
+    username: 03ee1c0f9b49b5
+    password: 884473b60937f1
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  jackson:
+    time-zone: UTC
+    date-format: yyyy-MM-dd'T'HH:mm:ss.SSS'Z'
+    default-property-inclusion: non_null
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+  compression:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: when-authorized
+
+logging:
+  level:
+    com.delivery.farmacia: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG
+    ROOT: INFO
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    file: "[%d{yyyy-MM-dd HH:mm:ss}] [%level] [%logger{36}] - %msg%n"
+    console: "[%d{yyyy-MM-dd HH:mm:ss}] [%highlight(%level)] [%cyan(%logger{36})] - %msg%n"
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: method
+
+# Configuración específica de la aplicación
+farmacia:
+  delivery:
+    jwt:
+      secret: ${JWT_SECRET:farmacia-delivery-secret-key-2024-must-be-very-long-and-secure}
+      expiration: 86400000   # 24 horas en ms
+      refresh-expiration: 604800000  # 7 días en ms
+    pedido:
+      radio-maximo-km: 15
+      tiempo-estimado-minutos: 45
+      monto-minimo-delivery: 20.00
+    stock:
+      alerta-minimo: 10
+      dias-vencimiento-alerta: 30
+    cors:
+      allowed-origins: ${CORS_ORIGINS:http://localhost:3000,http://localhost:4200,http://localhost:5173}

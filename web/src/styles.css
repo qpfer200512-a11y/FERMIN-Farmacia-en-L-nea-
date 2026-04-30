@@ -1,0 +1,161 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b1220;
+  color: #e7eaf0;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  background: #121a2b;
+  border: 1px solid #22304e;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 760px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid #2a3a60;
+  background: #0e1525;
+}
+
+.badge-ok {
+  border-color: #1f5f3c;
+  background: #0c1d14;
+  color: #b7f0cf;
+}
+
+.badge-bad {
+  border-color: #74333a;
+  background: #231114;
+  color: #ffd3d8;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+label {
+  font-size: 13px;
+  color: #b7c1d6;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a3a60;
+  background: #0e1525;
+  color: #e7eaf0;
+  outline: none;
+}
+
+button {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a3a60;
+  background: #1a2b4a;
+  color: #e7eaf0;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  background: #3a1620;
+  border-color: #74333a;
+}
+
+.btn-secondary {
+  background: #121a2b;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #22304e;
+  text-align: left;
+  padding: 10px 8px;
+  font-size: 14px;
+}
+
+.muted {
+  color: #b7c1d6;
+  font-size: 13px;
+}
+
+.error {
+  color: #ffd3d8;
+  border: 1px solid #74333a;
+  background: #231114;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.success {
+  color: #b7f0cf;
+  border: 1px solid #1f5f3c;
+  background: #0c1d14;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+

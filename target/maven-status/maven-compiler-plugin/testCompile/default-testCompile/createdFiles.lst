@@ -1,0 +1,10 @@
+com\delivery\farmacia\domain\model\ProductoTest$StockBajo.class
+com\delivery\farmacia\domain\model\ProductoTest$Vencimiento.class
+com\delivery\farmacia\application\service\ProductoApplicationServiceTest.class
+com\delivery\farmacia\domain\model\ProductoTest$EstadoActivo.class
+com\delivery\farmacia\domain\model\PedidoTest$Transiciones.class
+com\delivery\farmacia\domain\model\ProductoTest$ReducirStock.class
+com\delivery\farmacia\domain\model\PedidoTest.class
+com\delivery\farmacia\domain\model\ProductoTest$ReponerStock.class
+com\delivery\farmacia\domain\model\PedidoTest$Creacion.class
+com\delivery\farmacia\domain\model\ProductoTest.class

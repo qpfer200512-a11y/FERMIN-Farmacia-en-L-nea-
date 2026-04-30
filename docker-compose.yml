@@ -1,0 +1,87 @@
+version: '3.8'
+
+services:
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: farmacia-postgres
+    environment:
+      POSTGRES_DB: farmacia_delivery_db
+      POSTGRES_USER: farmacia_user
+      POSTGRES_PASSWORD: farmacia_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - farmacia-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U farmacia_user -d farmacia_delivery_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: farmacia-rabbitmq
+    ports:
+      - "5672:5672"    # AMQP
+      - "15672:15672"  # Management UI
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - farmacia-network
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: farmacia-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@farmacia.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    ports:
+      - "8081:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - farmacia-network
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: farmacia-app
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/farmacia_delivery_db
+      SPRING_RABBITMQ_HOST: rabbitmq
+    depends_on:
+      postgres:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+    networks:
+      - farmacia-network
+    restart: on-failure:3
+
+volumes:
+  postgres_data:
+  rabbitmq_data:
+
+networks:
+  farmacia-network:
+    driver: bridge

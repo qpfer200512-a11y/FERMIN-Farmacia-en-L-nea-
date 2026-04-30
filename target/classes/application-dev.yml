@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/farmacia_delivery_db
+    username: farmacia_user
+    password: farmacia_pass
+  jpa:
+    show-sql: true
+
+logging:
+  level:
+    com.delivery.farmacia: DEBUG
+    org.hibernate.SQL: DEBUG
