@@ -1,11 +1,14 @@
 package com.delivery.farmacia.infrastructure.adapter.in.web;
 
 import com.delivery.farmacia.application.dto.command.LoginCommand;
+import com.delivery.farmacia.application.dto.command.RegisterCustomerCommand;
 import com.delivery.farmacia.application.dto.command.VerifyMfaCommand;
 import com.delivery.farmacia.application.dto.response.LoginResponse;
 import com.delivery.farmacia.application.dto.response.MeResponse;
+import com.delivery.farmacia.application.dto.response.RegisterCustomerResponse;
 import com.delivery.farmacia.application.dto.response.TokenResponse;
 import com.delivery.farmacia.application.port.in.AuthUseCase;
+import com.delivery.farmacia.application.port.in.RegisterCustomerUseCase;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
@@ -19,9 +22,11 @@ import org.springframework.web.bind.annotation.*;
 public class AuthController {
 
     private final AuthUseCase authUseCase;
+    private final RegisterCustomerUseCase registerCustomerUseCase;
 
-    public AuthController(AuthUseCase authUseCase) {
+    public AuthController(AuthUseCase authUseCase, RegisterCustomerUseCase registerCustomerUseCase) {
         this.authUseCase = authUseCase;
+        this.registerCustomerUseCase = registerCustomerUseCase;
     }
 
     @PostMapping("/login")
@@ -36,10 +41,15 @@ public class AuthController {
         return ResponseEntity.ok(authUseCase.verifyMfa(command));
     }
 
+    @PostMapping("/register")
+    @Operation(summary = "Registro", description = "Registra un usuario (rol USER) y su cliente asociado")
+    public ResponseEntity<RegisterCustomerResponse> register(@Valid @RequestBody RegisterCustomerCommand command) {
+        return ResponseEntity.ok(registerCustomerUseCase.register(command));
+    }
+
     @GetMapping("/me")
     @Operation(summary = "Perfil actual", description = "Retorna datos del usuario autenticado")
     public ResponseEntity<MeResponse> me(Authentication authentication) {
         return ResponseEntity.ok(authUseCase.me(authentication.getName()));
     }
 }
-

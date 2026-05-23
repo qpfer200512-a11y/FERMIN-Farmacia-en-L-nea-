@@ -5,7 +5,8 @@ Proyecto educativo con **backend Spring Boot** (Clean Architecture) + **frontend
 - Autenticación: **Login + MFA (2 pasos)**
 - Autorización: **RBAC (perfil ADMIN)**
 - Gestión: **CRUD de usuarios/roles + asignación roles‑usuarios**
-- Dominio adicional: **CRUD de clientes**
+- Cliente: **perfil (Cliente) + CRUD de clientes (Admin)**
+- Compra: **crear pedido desde la web** + **email de confirmación** (RabbitMQ → consumidor → Mail)
 
 ## Stack
 
@@ -102,7 +103,7 @@ Endpoints principales:
 
 ## CRUD de Clientes (protegido con JWT)
 
-UI: `http://localhost:5173/clientes`
+UI (admin): `http://localhost:5173/clientes`
 
 Endpoints:
 - `POST /api/v1/clientes` (crear)
@@ -112,6 +113,21 @@ Endpoints:
 - `GET /api/v1/clientes/email/{email}` (buscar por email)
 - `PUT /api/v1/clientes/{id}` (actualizar)
 - `DELETE /api/v1/clientes/{id}` (eliminar / desactivar)
+
+## Compra (pedido) + email (RabbitMQ)
+
+UI (cliente):
+- Perfil cliente: `http://localhost:5173/perfil`
+- Tienda / compra: `http://localhost:5173/tienda`
+- Mis pedidos: `http://localhost:5173/mis-pedidos`
+
+Endpoints:
+- `POST /api/v1/pedidos` (crear pedido)
+- `GET /api/v1/pedidos/cliente/{clienteId}` (ver historial)
+
+Flujo email:
+1) `POST /api/v1/pedidos` publica un `PedidoCreadoEvent` en RabbitMQ
+2) Un consumer procesa el mensaje y envía email (SMTP) a `emailCliente`
 
 ## Variables de entorno (backend)
 
@@ -149,4 +165,3 @@ mvn spring-boot:run
 
 **3) Flyway / migraciones**
 - Si tu BD estaba “vieja”, aplica reset con `docker compose down -v`.
-

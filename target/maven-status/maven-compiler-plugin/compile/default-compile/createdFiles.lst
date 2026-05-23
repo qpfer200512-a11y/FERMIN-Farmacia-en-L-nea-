@@ -1,6 +1,8 @@
 com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\ProductoJpaEntity.class
+com\delivery\farmacia\infrastructure\integration\entidad\ConsultarDataEntidadResult.class
 com\delivery\farmacia\application\dto\response\ProductoResponse.class
 com\delivery\farmacia\infrastructure\adapter\in\web\GlobalExceptionHandler.class
+com\delivery\farmacia\infrastructure\geo\GoogleGeocodingService.class
 com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\ClienteJpaRepository.class
 com\delivery\farmacia\domain\model\Rol.class
 com\delivery\farmacia\domain\model\valueobjects\RolId.class
@@ -16,8 +18,12 @@ com\delivery\farmacia\application\port\in\BuscarProveedorUseCase.class
 com\delivery\farmacia\domain\model\Producto.class
 com\delivery\farmacia\infrastructure\adapter\in\web\AdminAssignmentController$AssignRolesRequest.class
 com\delivery\farmacia\application\dto\command\RegistrarClienteCommand.class
+com\delivery\farmacia\application\dto\command\RegisterCustomerCommand.class
 com\delivery\farmacia\domain\model\valueobjects\Direccion.class
 com\delivery\farmacia\domain\repository\MfaChallengeRepository.class
+com\delivery\farmacia\application\service\RegisterCustomerApplicationService.class
+com\delivery\farmacia\infrastructure\adapter\in\web\GeoController$ErrorBody.class
+com\delivery\farmacia\infrastructure\integration\entidad\EntidadConsultaService$Extraction.class
 com\delivery\farmacia\application\dto\response\MeResponse$Builder.class
 com\delivery\farmacia\application\port\in\RegistrarProveedorUseCase.class
 com\delivery\farmacia\application\dto\response\UserAdminResponse.class
@@ -26,6 +32,7 @@ com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\Proveedo
 com\delivery\farmacia\infrastructure\messaging\consumer\PedidoNotificacionConsumer.class
 com\delivery\farmacia\infrastructure\security\JwtAuthenticationFilter.class
 com\delivery\farmacia\application\service\PedidoApplicationService.class
+com\delivery\farmacia\infrastructure\integration\entidad\ConsultarDataEntidadRequest.class
 com\delivery\farmacia\application\dto\response\PedidoResponse$Builder.class
 com\delivery\farmacia\infrastructure\adapter\in\web\AuthController.class
 com\delivery\farmacia\infrastructure\email\EmailService.class
@@ -64,6 +71,7 @@ com\delivery\farmacia\domain\exception\DomainException.class
 com\delivery\farmacia\application\dto\response\LoginResponse$Builder.class
 com\delivery\farmacia\application\port\in\BuscarClienteUseCase.class
 com\delivery\farmacia\domain\exception\ClienteNotFoundException.class
+com\delivery\farmacia\infrastructure\adapter\in\web\EntidadConsultaController.class
 com\delivery\farmacia\application\dto\response\ClienteResponse$Builder.class
 com\delivery\farmacia\application\port\in\ActualizarClienteUseCase.class
 com\delivery\farmacia\domain\exception\PedidoNotFoundException.class
@@ -71,6 +79,8 @@ com\delivery\farmacia\infrastructure\config\WebConfig.class
 com\delivery\farmacia\application\port\in\BuscarProductoUseCase.class
 com\delivery\farmacia\application\dto\response\ClienteResponse.class
 com\delivery\farmacia\infrastructure\security\JwtService.class
+com\delivery\farmacia\application\dto\response\RegisterCustomerResponse$Builder.class
+com\delivery\farmacia\infrastructure\adapter\in\web\GeoController.class
 com\delivery\farmacia\infrastructure\adapter\in\web\ProveedorController.class
 com\delivery\farmacia\infrastructure\security\JwtProperties.class
 com\delivery\farmacia\shared\exception\ErrorCode.class
@@ -90,6 +100,7 @@ com\delivery\farmacia\application\mapper\ClienteMapper.class
 com\delivery\farmacia\application\dto\command\RegistrarProveedorCommand.class
 com\delivery\farmacia\application\dto\command\ActualizarClienteCommand.class
 com\delivery\farmacia\domain\repository\PedidoRepository.class
+com\delivery\farmacia\application\port\in\RegisterCustomerUseCase.class
 com\delivery\farmacia\application\dto\response\TokenResponse$Builder.class
 com\delivery\farmacia\application\port\in\AdminRoleUseCase.class
 com\delivery\farmacia\application\port\in\GestionarPedidoUseCase.class
@@ -113,11 +124,13 @@ com\delivery\farmacia\application\port\in\AuthUseCase.class
 com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\UsuarioJpaRepository.class
 com\delivery\farmacia\domain\model\valueobjects\EstadoPedido$1.class
 com\delivery\farmacia\domain\service\PedidoDomainService.class
+com\delivery\farmacia\application\dto\response\RegisterCustomerResponse.class
 com\delivery\farmacia\application\dto\response\ProveedorResponse$Builder.class
 com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\UsuarioJpaEntity.class
 com\delivery\farmacia\application\mapper\ProductoMapper.class
 com\delivery\farmacia\application\port\in\CrearPedidoUseCase.class
 com\delivery\farmacia\application\port\in\EliminarClienteUseCase.class
+com\delivery\farmacia\infrastructure\integration\entidad\EntidadConsultaService.class
 com\delivery\farmacia\domain\model\Pedido.class
 com\delivery\farmacia\application\service\IdentityApplicationService.class
 com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\RolJpaEntity.class
@@ -133,6 +146,7 @@ com\delivery\farmacia\infrastructure\adapter\out\persistence\mapper\ClienteJpaMa
 com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\PedidoJpaRepository.class
 com\delivery\farmacia\domain\model\valueobjects\ClienteId.class
 com\delivery\farmacia\infrastructure\adapter\in\web\ClienteController.class
+com\delivery\farmacia\infrastructure\geo\ReverseGeocodeResult.class
 com\delivery\farmacia\infrastructure\adapter\in\web\AdminUserController.class
 com\delivery\farmacia\domain\model\valueobjects\Telefono.class
 com\delivery\farmacia\application\dto\response\UserAdminResponse$Builder.class

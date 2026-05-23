@@ -13,6 +13,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\MfaChallengeJpaRepository.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\DetallePedidoJpaEntity.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\security\AuthUserDetails.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\response\RegisterCustomerResponse.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\response\PedidoResponse.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\Permission.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\Rol.java
@@ -23,12 +24,15 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\shared\util\Result.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\adapter\ClienteRepositoryAdapter.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\port\in\BuscarClienteUseCase.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\RegisterCustomerCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\VerifyMfaCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\shared\exception\ErrorCode.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\in\web\ClienteController.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\CreateUserCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\port\in\EliminarClienteUseCase.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\MfaChallengeJpaEntity.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\integration\entidad\ConsultarDataEntidadResult.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\service\RegisterCustomerApplicationService.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\messaging\consumer\PedidoNotificacionConsumer.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\UpdateRoleCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\valueobjects\CategoriaProducto.java
@@ -38,6 +42,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\ProductoJpaRepository.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\response\ClienteResponse.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\valueobjects\UsuarioId.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\in\web\GeoController.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\response\MeResponse.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\Pedido.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\service\PedidoDomainService.java
@@ -55,6 +60,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\CrearPedidoCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\UsuarioJpaEntity.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\PedidoJpaRepository.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\integration\entidad\EntidadConsultaService.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\DetallePedido.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\exception\ClienteNotFoundException.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\in\web\ProductoController.java
@@ -67,6 +73,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\config\SecurityConfig.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\LoginCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\port\in\BuscarProveedorUseCase.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\geo\ReverseGeocodeResult.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\UpdateUserCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\service\ClienteApplicationService.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\exception\ProveedorNotFoundException.java
@@ -85,6 +92,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\in\web\ProveedorController.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\adapter\ProveedorRepositoryAdapter.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\exception\DomainException.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\port\in\RegisterCustomerUseCase.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\valueobjects\EstadoPedido.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\repository\ProductoRepository.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\repository\ProveedorRepository.java
@@ -101,6 +109,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\messaging\model\PedidoCreadoEvent.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\mapper\ProductoMapper.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\mapper\ProveedorMapper.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\integration\entidad\ConsultarDataEntidadRequest.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\valueobjects\Dinero.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\repository\RolRepository.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\security\JwtService.java
@@ -115,6 +124,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\in\web\GlobalExceptionHandler.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\response\UserAdminResponse.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\messaging\config\RabbitMQConfig.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\geo\GoogleGeocodingService.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\port\in\ActualizarClienteUseCase.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\ActualizarClienteCommand.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\repository\ClienteJpaRepository.java
@@ -123,6 +133,7 @@ C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-de
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\RolJpaEntity.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\out\persistence\jpa\entity\ClienteJpaEntity.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\dto\command\RegistrarClienteCommand.java
+C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\infrastructure\adapter\in\web\EntidadConsultaController.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\application\service\ProductoApplicationService.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\valueobjects\Email.java
 C:\Users\Usuario\Desktop\Tarea-CleanArquitecture\FarmaciaDelivery_V5\farmacia-delivery\src\main\java\com\delivery\farmacia\domain\model\valueobjects\PedidoId.java
